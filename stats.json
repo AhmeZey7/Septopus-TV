@@ -6,11 +6,11 @@
   "senegal": 10,
   "senegalGroups": {
     "Sénégal | Généralistes": 1,
+    "Sénégal | Culture et divertissement": 2,
     "Sénégal | Religieuses": 3,
     "Sénégal | Régionales et communautaires": 2,
-    "Sénégal | Diaspora et langues nationales": 1,
-    "Sénégal | Éducation et jeunesse": 1,
-    "Sénégal | Culture, musique et divertissement": 2
+    "Sénégal | Diaspora": 1,
+    "Sénégal | Éducation et jeunesse": 1
   },
   "groups": 170,
   "sportGroups": 22,
@@ -21,5 +21,12 @@
     "Adeel": 336,
     "Doubo": 2282,
     "Nexonic": 38
+  },
+  "senegalPriority": {
+    "priorityTotal": 25,
+    "priorityIncluded": 1,
+    "senegalIncluded": 10,
+    "manifestCandidates": 13,
+    "progressingManifests": 10
   }
 }

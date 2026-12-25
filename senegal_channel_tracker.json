@@ -1,0 +1,1150 @@
+{
+  "schemaVersion": 2,
+  "lastResearchDate": "2026-12-25",
+  "notes": "Les sources sont des pistes de recherche et non des garanties de lecture. Aucun programme téléchargé; aucun jeton stocké. Les tests sont distants, pas depuis le Sénégal.",
+  "channels": [
+    {
+      "name": "RTS 1",
+      "id": "RTS1.sn@SD",
+      "aliases": [
+        "RTS1",
+        "RTS 1"
+      ],
+      "category": "Chaînes publiques",
+      "officialSite": "https://www.rts.sn/tv/rts-1",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rts.sn/tv/rts-1",
+        "https://tveapi.acan.group/myapiv2/directplayback/26/json"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rts.sn/tv/rts-1",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/26/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "RTS 2",
+      "id": "RTS2.sn@SD",
+      "aliases": [
+        "RTS2",
+        "RTS 2"
+      ],
+      "category": "Chaînes publiques",
+      "officialSite": "https://www.rts.sn/tv/rts-2",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rts.sn/tv/rts-2",
+        "https://tveapi.acan.group/myapiv2/directplayback/32/json"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rts.sn/tv/rts-2",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/32/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "RTS 3 – Tambacounda",
+      "id": "RTS3.sn@SD",
+      "aliases": [
+        "RTS3",
+        "RTS 3",
+        "Tambacounda"
+      ],
+      "category": "Chaînes publiques",
+      "officialSite": "https://www.rts.sn/tv/rts-3",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rts.sn/tv/rts-3",
+        "https://tveapi.acan.group/myapiv2/directplayback/42/json"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rts.sn/tv/rts-3",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/42/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "RTS 4 – Casamance / Ziguinchor",
+      "id": "RTS4.sn@SD",
+      "aliases": [
+        "RTS4",
+        "RTS 4",
+        "Casamance / Ziguinchor"
+      ],
+      "category": "Chaînes publiques",
+      "officialSite": "https://www.rts.sn/tv/rts-4",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rts.sn/tv/rts-4",
+        "https://tveapi.acan.group/myapiv2/directplayback/51/json"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rts.sn/tv/rts-4",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/51/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "RTS 5 – Matam",
+      "id": "RTS5.sn@SD",
+      "aliases": [
+        "RTS5",
+        "RTS 5",
+        "Matam"
+      ],
+      "category": "Chaînes publiques",
+      "officialSite": "https://www.rts.sn/tv/rts-5",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rts.sn/tv/rts-5",
+        "https://tveapi.acan.group/myapiv2/directplayback/52/json"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rts.sn/tv/rts-5",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/52/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "2STV",
+      "id": "2STV.sn@SD",
+      "aliases": [
+        "2S TV",
+        "2STV Sénégal"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://2stv.net/live",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://2stv.net/live",
+        "https://www.2stv.net/faq",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [
+        {
+          "url": "https://live.babslab.tech/memfs/ee8300af-18c5-4b02-bea5-3c85b09d8476.m3u8",
+          "source": "https://2stv.net/live"
+        }
+      ],
+      "resolution": null,
+      "availability": "Manifeste explicitement publié dans streamUrl du lecteur officiel; HTTP 404 lors du premier test.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [
+        {
+          "url": "https://live.babslab.tech/memfs/ee8300af-18c5-4b02-bea5-3c85b09d8476.m3u8",
+          "ok": false,
+          "details": "HTTP Error 404: Not Found",
+          "checkedAt": "2026-12-25T19:55:09.720138+00:00"
+        }
+      ],
+      "restrictions": "Disponibilité non confirmée.",
+      "status": "Flux inaccessible",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://2stv.net/live",
+          "kind": "html",
+          "allowedHosts": [
+            "live.babslab.tech"
+          ],
+          "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Sen TV",
+      "id": "SenTV.sn@SD",
+      "aliases": [
+        "SenTV",
+        "SENTV",
+        "DMedia"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://sentv.sn/tv",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://sentv.sn/tv",
+        "https://tveapi.acan.group/myapiv2/directplayback/2/json",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200 et API publique du lecteur; adresse de session.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "URL avec paramètres de session; pas de contournement.",
+      "status": "Flux temporaire",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://sentv.sn/tv",
+          "kind": "html"
+        },
+        {
+          "url": "https://tveapi.acan.group/myapiv2/directplayback/2/json",
+          "kind": "json",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Walf TV",
+      "id": "WalfTV.sn@SD",
+      "aliases": [
+        "Walfadjri TV",
+        "WALF"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://walf-groupe.com",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://walf-groupe.com",
+        "https://www.youtube.com/channel/UCLx-m9nUdtVEF56rVQy_75Q",
+        "https://play.google.com/store/apps/details?id=com.acangroup.walftv",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Site officiel avec lecteur YouTube; application officielle; aucun HLS permanent identifié.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://walf-groupe.com",
+          "kind": "html"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "7TV",
+      "id": "7TVSenegal.sn@SD",
+      "aliases": [
+        "7 TV",
+        "7TV AZACTU",
+        "LCS"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://www.youtube.com/channel/UC32mUY43bA0yIrLfqcCNwww",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.youtube.com/channel/UC32mUY43bA0yIrLfqcCNwww",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv",
+        "https://www.leral.net/Ecoutez-Radio-Regardez-TV_r58.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Directs et replays de la chaîne officielle YouTube; aucun HLS autonome identifié.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "iTV",
+      "id": "ITV.sn@SD",
+      "aliases": [
+        "iTV Sénégal",
+        "ITV Emedia"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/",
+        "https://www.leral.net/Ecoutez-Radio-Regardez-TV_r58.html"
+      ],
+      "publicCandidates": [
+        {
+          "url": "https://rezopro.playerlive.nl/itv_senegal/itv_senegal/playlist.m3u8",
+          "source": "https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/"
+        }
+      ],
+      "resolution": null,
+      "availability": "Manifeste public trouvé dans la page Emedia; HTTP 404.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [
+        {
+          "url": "https://rezopro.playerlive.nl/itv_senegal/itv_senegal/playlist.m3u8",
+          "ok": false,
+          "details": "HTTP Error 404: Not Found",
+          "checkedAt": "2026-12-25T19:55:09.720138+00:00"
+        }
+      ],
+      "restrictions": "",
+      "status": "Flux inaccessible",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/",
+          "kind": "html",
+          "allowedHosts": [
+            "rezopro.playerlive.nl"
+          ],
+          "pathPattern": "^/itv_senegal/"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "RDV TV",
+      "id": "RDVTV.sn@SD",
+      "aliases": [
+        "RDV",
+        "Radio Dunya Vision"
+      ],
+      "category": "Généralistes",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.leral.net/RDV-TV-en-direct_a405571.html",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Leral renvoie au direct YouTube officiel RDV; aucun manifeste autonome découvert.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Africa 7",
+      "id": "Africa7.sn@SD",
+      "aliases": [
+        "Africa7",
+        "Africa 7 TV"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://www.africa7radiotv.com/",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.africa7radiotv.com/",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [
+        {
+          "url": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
+          "source": "https://www.africa7radiotv.com/"
+        }
+      ],
+      "resolution": null,
+      "availability": "Manifeste public en direct; séquence en progression lors de deux lectures espacées (test distant).",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [
+        {
+          "url": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            717388,
+            717394
+          ],
+          "targetDuration": 3,
+          "checkedAt": "2026-12-25T19:55:09.720138+00:00"
+        }
+      ],
+      "restrictions": "",
+      "status": "Validée et intégrée",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.africa7radiotv.com/",
+          "kind": "html",
+          "allowedHosts": [
+            "stream.d24tv.com"
+          ],
+          "pathPattern": "^/hls/stream1/"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": true,
+      "selectedURL": "https://stream.d24tv.com/hls/stream1/stream.m3u8"
+    },
+    {
+      "name": "Leral TV",
+      "id": "LeralTV.sn@SD",
+      "aliases": [
+        "Leral",
+        "Leralnet"
+      ],
+      "category": "Information",
+      "officialSite": "https://www.leral.net/Leral-TV-en-direct-la-chaine-partout-dans-le-monde_a270638.html",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.leral.net/Leral-TV-en-direct-la-chaine-partout-dans-le-monde_a270638.html",
+        "https://www.leral.net/Ecoutez-Radio-Regardez-TV_r58.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Page officielle HTTP 200; lecteur YouTube intégré.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.leral.net/Leral-TV-en-direct-la-chaine-partout-dans-le-monde_a270638.html",
+          "kind": "html"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Rewmi TV",
+      "id": "RewmiTV.sn@SD",
+      "aliases": [
+        "Rewmi",
+        "Rewmi Officiel"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://www.rewmi.com",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.rewmi.com",
+        "https://www.youtube.com/channel/UChTJIc_62o0cIQfgvTlJa4g",
+        "https://www.leral.net/Ecoutez-Radio-Regardez-TV_r58.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Site institutionnel et directs YouTube officiels; aucun HLS permanent.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.rewmi.com",
+          "kind": "html"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "GTV – Global Television",
+      "id": "GTV.sn@SD",
+      "aliases": [
+        "GTV",
+        "Global Télévision"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://dtv.sn",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://dtv.sn",
+        "https://cnra.sn/blog/service-media/globaltelevison-gtv/",
+        "https://play.google.com/store/apps/details?id=com.acangroup.globaltv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Le CNRA référence dtv.sn (HTTP 503 au test); application GTV Sénégal identifiée.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://dtv.sn",
+          "kind": "html"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Sunu Label TV",
+      "id": "SunuLabelTV.sn@SD",
+      "aliases": [
+        "SunuLabel TV",
+        "Label TV"
+      ],
+      "category": "Information",
+      "officialSite": "https://www.labeltelevision.com/direct-sunulabel-tv",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.labeltelevision.com/direct-sunulabel-tv",
+        "https://dakarbuzz.sn/tv-senegal-en-direct/",
+        "https://invisiblenetwork.ai/live/SunuLabelTV.sn"
+      ],
+      "publicCandidates": [
+        {
+          "url": "https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8",
+          "source": "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u"
+        }
+      ],
+      "resolution": null,
+      "availability": "Le répertoire IPTV-org contient un lien non permanent, HTTP 503 au test.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [
+        {
+          "url": "https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8",
+          "ok": false,
+          "details": "HTTP Error 503: Service Unavailable",
+          "checkedAt": "2026-12-25T19:55:09.720138+00:00"
+        }
+      ],
+      "restrictions": "Not 24/7; origine à confirmer sur le site officiel.",
+      "status": "Flux inaccessible",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://www.labeltelevision.com/direct-sunulabel-tv",
+          "kind": "html",
+          "allowedHosts": [
+            "live3.acangroup.org"
+          ],
+          "pathPattern": "^/publiclive/sunulabel/"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "L'Obs TV",
+      "id": "LObsTV.sn@SD",
+      "aliases": [
+        "L Observateur TV",
+        "L’Obs TV"
+      ],
+      "category": "Information",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://tvchannel.world/channel/l-obs-tv-sn/",
+        "https://www.lebouquetafricain.com/"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Références de la chaîne et du groupe Futurs Médias, pas de source publique directe confirmée.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Aucun flux public admissible trouvé",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Dakar TV International",
+      "id": "DakarTVInternational.sn@SD",
+      "aliases": [
+        "DTI",
+        "Dakar TV"
+      ],
+      "category": "Généralistes",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.lyngsat.com/tvchannels/sn/Dakar-TV-International.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Présence recensée dans un répertoire satellite; aucun flux HLS officiel identifié.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Aucun flux public admissible trouvé",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "SSM TV",
+      "id": "SSMTV.sn@SD",
+      "aliases": [
+        "SSM"
+      ],
+      "category": "Généralistes",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.lyngsat.com/tvchannels/sn/SSM-TV.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Répertoire satellite indiquant le bouquet Canal+ Afrique.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "Distribution chiffrée recensée; pas de récupération de flux réservé.",
+      "status": "Aucun flux public admissible trouvé",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "AADA TV",
+      "id": "AADATV.sn@SD",
+      "aliases": [
+        "AADA Africa Motion"
+      ],
+      "category": "Généralistes",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Diffuseur identifié dans le registre ARTP; aucun HLS public identifiée.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Aucun flux public admissible trouvé",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Dunya TV",
+      "id": "DunyaTV.sn@SD",
+      "aliases": [
+        "DUN YAA TV",
+        "RDV Music",
+        "Dunya"
+      ],
+      "category": "Culture et divertissement",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Registre ARTP: ancienne RDV Music, EXCAF Télécoms. Aucun HLS public confirmé.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Aucun flux public admissible trouvé",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Sunu Yeuf",
+      "id": "SunuYeuf.sn@SD",
+      "aliases": [
+        "Sunuyeuf"
+      ],
+      "category": "Culture et divertissement",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.lebouquetafricain.com/chaine-tv/sunu-yeuf/",
+        "https://www.molotov.tv/fr_fr/c/645/sunuyeuf"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Distribution officielle par bouquet et Molotov; pas de direct gratuit indépendant confirmé.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "Option payante sur Molotov et abonnement chez les distributeurs identifiés.",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Afrika Poulaar TV",
+      "id": "AfrikaPoulaarTV.sn@SD",
+      "aliases": [
+        "Afrika Pulaar télévision",
+        "Afrika Pulaar TV"
+      ],
+      "category": "Langues nationales",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.youtube.com/watch?v=LKx4IXgLOCA"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Éditeur YouTube Afrika Pulaar télévision retrouvé; pas de HLS autonome confirmé.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Radio Télévision Fulbé (RTF)",
+      "id": "RadioTeleFulbe.sn@SD",
+      "aliases": [
+        "Radio Télé Fulbe",
+        "RTF",
+        "Fulbe TV"
+      ],
+      "category": "Langues nationales",
+      "officialSite": "https://fulbetv.com/",
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://fulbetv.com/",
+        "https://www.youtube.com/channel/UClJRMVua8R0CdaFrrQ0vfwg",
+        "https://www.leral.net/Ecoutez-Radio-Regardez-TV_r58.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Site et chaîne officielle de directs/replays; aucun manifeste HLS dans le HTML.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "tests": [],
+      "restrictions": "",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [
+        {
+          "url": "https://fulbetv.com/",
+          "kind": "html"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    },
+    {
+      "name": "Pulaagu TV",
+      "id": "Pulaagu.sn@SD",
+      "aliases": [
+        "Pulaagu",
+        "PULAAGU"
+      ],
+      "category": "Langues nationales",
+      "officialSite": null,
+      "sourcesExplored": [
+        "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
+        "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
+        "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
+        "https://www.lebouquetafricain.com/chaine-tv/pulaagu/",
+        "https://www.lyngsat.com/tvchannels/ml/Pulaagu.html"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Chaîne de fiction en pulaar distribuée par bouquet; aucun HLS gratuit autorisé confirmé.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": null,
+      "tests": [],
+      "restrictions": "Abonnement; classement Sénégal demandé, origine éditoriale à confirmer.",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
+      "discovery": [],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null
+    }
+  ],
+  "otherChannelHealth": {
+    "africa7.sn": {
+      "included": true,
+      "selectedURL": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": null,
+      "tests": [
+        {
+          "url": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            717388,
+            717394
+          ],
+          "targetDuration": 3,
+          "checkedAt": "2026-12-25T19:55:09.720138+00:00"
+        }
+      ]
+    },
+    "a2ireligion.sn": {
+      "included": true,
+      "selectedURL": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
+      "status": "Disponible de manière intermittente",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": "720p",
+      "tests": [
+        {
+          "url": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            17763,
+            17764
+          ],
+          "targetDuration": 12
+        }
+      ]
+    },
+    "ahlousunnahtv.sn": {
+      "included": true,
+      "selectedURL": "https://tv.sunnahmediagroupe.com/index.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": null,
+      "tests": [
+        {
+          "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            12596,
+            12599
+          ],
+          "targetDuration": 4
+        }
+      ]
+    },
+    "imtv.sn": {
+      "included": true,
+      "selectedURL": "https://tv.imediasn.com/hls/live/index.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": null,
+      "tests": [
+        {
+          "url": "https://tv.imediasn.com/hls/live/index.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            1443,
+            1444
+          ],
+          "targetDuration": 8
+        }
+      ]
+    },
+    "gmstv.sn": {
+      "included": true,
+      "selectedURL": "https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": "1080p",
+      "tests": [
+        {
+          "url": "https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            103588,
+            103590
+          ],
+          "targetDuration": 26
+        }
+      ]
+    },
+    "lougatv.sn": {
+      "included": true,
+      "selectedURL": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": "480p",
+      "tests": [
+        {
+          "url": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            299,
+            301
+          ],
+          "targetDuration": 12
+        }
+      ]
+    },
+    "a2itv.sn": {
+      "included": true,
+      "selectedURL": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": null,
+      "tests": [
+        {
+          "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            17761,
+            17763
+          ],
+          "targetDuration": 13
+        }
+      ]
+    },
+    "senjeunestv.sn": {
+      "included": true,
+      "selectedURL": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "status": "Disponible de manière intermittente",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": "480p",
+      "tests": [
+        {
+          "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            957,
+            959
+          ],
+          "targetDuration": 12
+        }
+      ]
+    },
+    "a2imusic.sn": {
+      "included": true,
+      "selectedURL": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+      "status": "Disponible de manière intermittente",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": "720p",
+      "tests": [
+        {
+          "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            232901,
+            232903
+          ],
+          "targetDuration": 15
+        }
+      ]
+    },
+    "amanitv.sn": {
+      "included": true,
+      "selectedURL": "https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8",
+      "status": "Validée et intégrée",
+      "consecutiveFailures": 0,
+      "lastCheckAt": "2026-12-25T19:55:09.720138+00:00",
+      "resolution": null,
+      "tests": [
+        {
+          "url": "https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8",
+          "ok": true,
+          "details": "sequence advances",
+          "sequence": [
+            13864,
+            13867
+          ],
+          "targetDuration": 5
+        }
+      ]
+    }
+  },
+  "summary": {
+    "priorityTotal": 25,
+    "priorityIncluded": 1,
+    "senegalIncluded": 10,
+    "manifestCandidates": 13,
+    "progressingManifests": 10
+  },
+  "lastManualCheckAt": "2026-12-25T19:55:09.720138+00:00"
+}

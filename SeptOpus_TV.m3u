@@ -7,6 +7,10 @@
 # Disponibilité au Sénégal non testée localement; aucun contournement géographique.
 #EXTINF:-1 tvg-id="Africa7.sn@SD" tvg-logo="https://africa7media.com/wp-content/uploads/2024/12/Africa7-logo-BLANC-scaled-1.png" tvg-country="SN" group-title="Sénégal | Généralistes",Africa 7
 https://stream.d24tv.com/hls/stream1/stream.m3u8
+#EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" tvg-country="SN" group-title="Sénégal | Culture et divertissement",A2i Music (720p) [Not 24/7]
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AmaniTV.sn@SD" tvg-logo="https://amanitv.media/wp-content/uploads/2021/07/ama-tv-logo.png" tvg-country="SN" group-title="Sénégal | Culture et divertissement",Amani TV
+https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8
 #EXTINF:-1 tvg-id="A2iReligion.sn@SD" tvg-logo="https://i.imgur.com/54WrwyN.jpg" tvg-country="SN" group-title="Sénégal | Religieuses",A2i Religion (720p) [Not 24/7]
 https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" tvg-logo="https://sunnahmediagroupe.com/logo.webp" tvg-country="SN" group-title="Sénégal | Religieuses",Ahlou Sunnah TV
@@ -17,14 +21,10 @@ https://tv.imediasn.com/hls/live/index.m3u8
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 #EXTINF:-1 tvg-id="LougaTV.sn@SD" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" tvg-country="SN" group-title="Sénégal | Régionales et communautaires",Louga TV (480p)
 https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="A2iTV.sn@SD" tvg-logo="https://www.a2itv.com/wp-content/uploads/2026/11/a2itv-partage-1200x630-1.jpg" tvg-country="SN" group-title="Sénégal | Diaspora et langues nationales",A2i TV
+#EXTINF:-1 tvg-id="A2iTV.sn@SD" tvg-logo="https://www.a2itv.com/wp-content/uploads/2026/11/a2itv-partage-1200x630-1.jpg" tvg-country="SN" group-title="Sénégal | Diaspora",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" tvg-country="SN" group-title="Sénégal | Éducation et jeunesse",SenJeunes TV (480p) [Not 24/7]
 https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" tvg-country="SN" group-title="Sénégal | Culture, musique et divertissement",A2i Music (720p) [Not 24/7]
-https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="AmaniTV.sn@SD" tvg-logo="https://amanitv.media/wp-content/uploads/2021/07/ama-tv-logo.png" tvg-country="SN" group-title="Sénégal | Culture, musique et divertissement",Amani TV
-https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" tvg-country="FR" group-title="SPORTS | Afrique",Africa 24 Sport (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm@SD" tvg-logo="https://i.imgur.com/DiIei9F.png" tvg-country="CM" group-title="SPORTS | Afrique",CRTV Sports and Entertainment (360p)

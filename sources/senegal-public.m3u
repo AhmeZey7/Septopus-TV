@@ -15,4 +15,6 @@ https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8
 # Source : https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/
 #EXTINF:-1 tvg-id="ITV.sn@SD" tvg-country="SN",iTV
 https://rezopro.playerlive.nl/itv_senegal/itv_senegal/playlist.m3u8
-
+# Source officielle : https://2stv.net/live (candidat non validé; surveillé avant intégration)
+#EXTINF:-1 tvg-id="2STV.sn@SD" tvg-country="SN",2STV
+https://live.babslab.tech/memfs/ee8300af-18c5-4b02-bea5-3c85b09d8476.m3u8

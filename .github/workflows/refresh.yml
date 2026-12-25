@@ -7,6 +7,9 @@ on:
   push:
     paths:
       - 'scripts/update.mjs'
+      - 'scripts/senegal.mjs'
+      - 'sources/senegal-public.m3u'
+      - 'senegal_channel_tracker.json'
       - 'sources/selection-v1.m3u'
       - '.github/workflows/refresh.yml'
 
@@ -20,7 +23,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Vérifier le générateur
@@ -32,7 +35,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add SeptOpus_TV.m3u stats.json
+          git add SeptOpus_TV.m3u stats.json senegal_channel_tracker.json
           if git diff --cached --quiet; then
             echo 'Aucun changement.'
           else
