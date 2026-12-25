@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastResearchDate": "2026-12-25",
-  "notes": "Les sources sont des pistes de recherche et non des garanties de lecture. Aucun programme téléchargé; aucun jeton stocké. Les tests sont distants, pas depuis le Sénégal.",
+  "notes": "Recherche sur les 25 chaînes initiales plus TFM. Les sources sont des pistes, non des garanties de lecture. Aucun programme ni URL signée téléchargé ou conservé; les tests HLS sont distants.",
   "channels": [
     {
       "name": "RTS 1",
@@ -17,7 +17,13 @@
         "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
         "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
         "https://www.rts.sn/tv/rts-1",
-        "https://tveapi.acan.group/myapiv2/directplayback/26/json"
+        "https://tveapi.acan.group/myapiv2/directplayback/26/json",
+        "https://www.lyngsat.com/stream/tvchannels/sn/RTS-1.html",
+        "https://www.dailymotion.com/video/x7otvfl",
+        "https://api.dailymotion.com/video/x7otvfl",
+        "https://play.google.com/store/apps/details?id=com.acan.rts",
+        "https://tds.sn/portfolio/la-tnt-comment-ca-marche/",
+        "https://www.giniko.com/watch.php?id=20"
       ],
       "publicCandidates": [],
       "resolution": null,
@@ -36,6 +42,11 @@
         {
           "url": "https://tveapi.acan.group/myapiv2/directplayback/26/json",
           "kind": "json",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://api.dailymotion.com/video/x7otvfl",
+          "kind": "dailymotion-metadata",
           "metadataOnly": true
         }
       ],
@@ -59,7 +70,19 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "LyngSat renvoie à la page officielle RTS; aucun HLS additionnel.",
+            "Dailymotion : live publié par RTS-Senegal, onair=false à la vérification.",
+            "Application RTS L'Officiel disponible publiquement, annonce une interface télécommande.",
+            "Giniko demande un compte; aucune URL de flux d'abonnement recherchée."
+          ]
+        }
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "RTS 2",
@@ -117,7 +140,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "RTS 3 – Tambacounda",
@@ -176,7 +200,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "RTS 4 – Casamance / Ziguinchor",
@@ -235,7 +260,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "RTS 5 – Matam",
@@ -294,7 +320,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "2STV",
@@ -311,7 +338,13 @@
         "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
         "https://2stv.net/live",
         "https://www.2stv.net/faq",
-        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv",
+        "https://www.2stv.net/live",
+        "https://www.bantambatv.net/live",
+        "https://www.senegambiantv.net/live",
+        "https://live.2stv.net/",
+        "https://www.youtube.com/channel/UCeLEGbj240J6JhpP7ba8GwA",
+        "https://www.dailymotion.com/user/2stvsenegal"
       ],
       "publicCandidates": [
         {
@@ -350,6 +383,30 @@
             "live.babslab.tech"
           ],
           "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
+        },
+        {
+          "url": "https://www.2stv.net/live",
+          "kind": "html",
+          "allowedHosts": [
+            "live.babslab.tech"
+          ],
+          "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
+        },
+        {
+          "url": "https://www.bantambatv.net/live",
+          "kind": "html",
+          "allowedHosts": [
+            "live.babslab.tech"
+          ],
+          "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
+        },
+        {
+          "url": "https://www.senegambiantv.net/live",
+          "kind": "html",
+          "allowedHosts": [
+            "live.babslab.tech"
+          ],
+          "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
         }
       ],
       "consecutiveFailures": 2,
@@ -364,7 +421,87 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 1
         }
-      ]
+      ],
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "Quatre pages du groupe publient le même manifeste Babslab.",
+            "Deux nouvelles requêtes indépendantes : HTTP 404.",
+            "Ancien sous-domaine HTTPS : HTTP 503; en HTTP redirige vers Giniko; pas de récupération d'un flux sous abonnement."
+          ]
+        }
+      ],
+      "focusPriority": "haute"
+    },
+    {
+      "name": "TFM (Télé Futurs Médias)",
+      "id": "TFM.sn@SD",
+      "aliases": [
+        "TFM",
+        "Télé Futurs Médias",
+        "Groupe Futurs Médias"
+      ],
+      "category": "Généralistes",
+      "officialSite": "https://www.igfm.sn/tfm-live",
+      "sourcesExplored": [
+        "https://www.igfm.sn/tfm-live",
+        "https://www.gfm.sn/tfm/",
+        "https://www.gfm.sn/gfm-pres-de-chez-vous/",
+        "https://www.igfm.sn/fetchers/fetch_live.php",
+        "https://www.dailymotion.com/video/x7wcr45",
+        "https://www.dailymotion.com/video/x7uapkn",
+        "https://api.dailymotion.com/video/x7wcr45",
+        "https://api.dailymotion.com/video/x7uapkn",
+        "https://www.youtube.com/channel/UC5NQ49FVRIAuWE1el6L2gkg",
+        "https://www.giniko.com/watch.php?id=192"
+      ],
+      "publicCandidates": [],
+      "resolution": null,
+      "availability": "Le lecteur iGFM intègre TFM LIVE sur Dailymotion. Les deux directs officiels sont publiés mais signalés hors antenne par leur métadonnée onair=false lors du contrôle.",
+      "lastResearchDate": "2026-12-25",
+      "lastCheckAt": "2026-12-25T20:06:41.067Z",
+      "tests": [],
+      "restrictions": "Lecture via plateforme officielle uniquement; aucun HLS permanent autonome validé. Ne pas extraire les URL de session ni les flux d'abonnement.",
+      "status": "Disponible uniquement sur une plateforme officielle",
+      "nextAction": "Surveiller la réponse du lecteur iGFM, les deux directs Dailymotion et toute nouvelle source HLS publique permanente.",
+      "discovery": [
+        {
+          "url": "https://www.igfm.sn/tfm-live",
+          "kind": "html",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://www.igfm.sn/fetchers/fetch_live.php",
+          "kind": "igfm-player",
+          "channel": "tfm",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://api.dailymotion.com/video/x7wcr45",
+          "kind": "dailymotion-metadata",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://api.dailymotion.com/video/x7uapkn",
+          "kind": "dailymotion-metadata",
+          "metadataOnly": true
+        }
+      ],
+      "consecutiveFailures": 0,
+      "included": false,
+      "selectedURL": null,
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "Le site iGFM appelle un lecteur public en POST read-only, qui renvoie le player Dailymotion x7wcr45.",
+            "API publique : x7wcr45 et x7uapkn sont de type live, publiés par telefutursmedias, onair=false.",
+            "Le compte officiel TFM YouTube est confirmé; pas de signal permanent autonome confirmé."
+          ]
+        }
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "Sen TV",
@@ -382,7 +519,12 @@
         "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
         "https://sentv.sn/tv",
         "https://tveapi.acan.group/myapiv2/directplayback/2/json",
-        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv",
+        "https://sentv.sn/dmedia",
+        "https://actunet.net/regardez-sen-tv-direct-actunet-net/",
+        "https://acangroup.org/aar/sentv.php",
+        "https://play.google.com/store/apps/details?id=com.acangroup.sentv",
+        "https://www.lebouquetafricain.com/chaine-tv/sentv/"
       ],
       "publicCandidates": [],
       "resolution": null,
@@ -402,6 +544,19 @@
           "url": "https://tveapi.acan.group/myapiv2/directplayback/2/json",
           "kind": "json",
           "metadataOnly": true
+        },
+        {
+          "url": "https://actunet.net/regardez-sen-tv-direct-actunet-net/",
+          "kind": "html",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://acangroup.org/aar/sentv.php",
+          "kind": "html",
+          "allowedHosts": [
+            "acangroup.org"
+          ],
+          "pathPattern": "^/publiclive/sentv(?:\\.stream)?/"
         }
       ],
       "consecutiveFailures": 0,
@@ -424,7 +579,17 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "ActuNet appartient au groupe DMedia et annonce la diffusion de Sen TV; son iframe aCAN historique répond HTTP 404.",
+            "Le site officiel DMedia confirme l'application gratuite et la réception satellite en clair; les liens du lecteur actuel sont de session."
+          ]
+        }
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "Walf TV",
@@ -442,21 +607,38 @@
         "https://walf-groupe.com",
         "https://www.youtube.com/channel/UCLx-m9nUdtVEF56rVQy_75Q",
         "https://play.google.com/store/apps/details?id=com.acangroup.walftv",
-        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv"
+        "https://artp.sn/la-regulation/radiocommunications/radiodiffusions/annuaires-des-frequences-tv",
+        "https://walf-groupe.com/tv/",
+        "https://walf-groupe.com/walf-tv/",
+        "https://acangroup.org/aar/walftv_iframe.php",
+        "https://www.dailymotion.com/video/x5qyolp"
       ],
       "publicCandidates": [],
       "resolution": null,
-      "availability": "Site officiel avec lecteur YouTube; application officielle; aucun HLS permanent identifié.",
+      "availability": "Le lecteur officiel aCAN est accessible, mais l'adresse HLS dépend d'une signature.",
       "lastResearchDate": "2026-12-25",
       "lastCheckAt": "2026-12-25T19:57:15.141Z",
       "tests": [],
-      "restrictions": "",
-      "status": "Disponible uniquement sur une plateforme officielle",
+      "restrictions": "Ne conserver ni réutiliser de signature; aucun contournement.",
+      "status": "Flux temporaire",
       "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
       "discovery": [
         {
           "url": "https://walf-groupe.com",
           "kind": "html"
+        },
+        {
+          "url": "https://walf-groupe.com/walf-tv/",
+          "kind": "html",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://acangroup.org/aar/walftv_iframe.php",
+          "kind": "html",
+          "allowedHosts": [
+            "live1.acangroup.org"
+          ],
+          "pathPattern": "^/publiclive/walftv\\.stream/playlist\\.m3u8$"
         }
       ],
       "consecutiveFailures": 0,
@@ -471,7 +653,18 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "Les deux pages officielles intègrent le même lecteur aCAN HTTP 200.",
+            "Le lecteur contient une référence HLS avec wmsAuthSign. Aucune valeur de signature n'a été conservée, testée ou retirée.",
+            "Les contenus YouTube et l'application officielle restent des alternatives séparées."
+          ]
+        }
+      ],
+      "focusPriority": "haute"
     },
     {
       "name": "7TV",
@@ -504,7 +697,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "iTV",
@@ -573,7 +767,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 1
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "RDV TV",
@@ -604,7 +799,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "Africa 7",
@@ -669,7 +865,8 @@
           "checkedAt": "2026-12-25T19:56:40.647Z",
           "result": "URL hors périmètre ou avec authentification"
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "Leral TV",
@@ -714,7 +911,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "Rewmi TV",
@@ -760,7 +958,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "GTV – Global Television",
@@ -803,7 +1002,8 @@
           "checkedAt": "2026-12-25T19:56:40.373Z",
           "result": "fetch failed"
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "Sunu Label TV",
@@ -870,7 +1070,8 @@
           "checkedAt": "2026-12-25T19:56:41.099Z",
           "result": "URL hors périmètre ou avec authentification"
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "L'Obs TV",
@@ -880,28 +1081,51 @@
         "L’Obs TV"
       ],
       "category": "Information",
-      "officialSite": null,
+      "officialSite": "https://www.igfm.sn/lobstv-live",
       "sourcesExplored": [
         "https://github.com/iptv-org/iptv/blob/master/streams/sn.m3u",
         "https://github.com/AdeelWajid/iptv_validated_list/blob/main/playlists/countries/sn.m3u",
         "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/countries/sn.m3u",
         "https://tvchannel.world/channel/l-obs-tv-sn/",
-        "https://www.lebouquetafricain.com/"
+        "https://www.lebouquetafricain.com/",
+        "https://www.igfm.sn/lobstv-live",
+        "https://www.igfm.sn/fetchers/fetch_live.php"
       ],
       "publicCandidates": [],
       "resolution": null,
-      "availability": "Références de la chaîne et du groupe Futurs Médias, pas de source publique directe confirmée.",
+      "availability": "Page iGFM retrouvée, mais réponse du lecteur incohérente (RFM). Identité du flux non confirmée.",
       "lastResearchDate": "2026-12-25",
       "lastCheckAt": null,
       "tests": [],
       "restrictions": "",
       "status": "Aucun flux public admissible trouvé",
       "nextAction": "Recontrôler les sources publiques et vérifier tout nouveau manifeste admissible.",
-      "discovery": [],
+      "discovery": [
+        {
+          "url": "https://www.igfm.sn/lobstv-live",
+          "kind": "html",
+          "metadataOnly": true
+        },
+        {
+          "url": "https://www.igfm.sn/fetchers/fetch_live.php",
+          "kind": "igfm-player",
+          "channel": "lobstv",
+          "metadataOnly": true
+        }
+      ],
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "researchHistory": [
+        {
+          "date": "2026-12-25",
+          "notes": [
+            "Page iGFM identifiée; la réponse du lecteur renvoie actuellement un flux nommé RFM, pas une vidéo L'Obs confirmée. Ne pas intégrer ce flux."
+          ]
+        }
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "Dakar TV International",
@@ -931,7 +1155,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "SSM TV",
@@ -960,7 +1185,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "AADA TV",
@@ -989,7 +1215,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "Dunya TV",
@@ -1020,7 +1247,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "Sunu Yeuf",
@@ -1050,7 +1278,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "Afrika Poulaar TV",
@@ -1080,7 +1309,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     },
     {
       "name": "Radio Télévision Fulbé (RTF)",
@@ -1127,7 +1357,8 @@
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
-      ]
+      ],
+      "focusPriority": "standard"
     },
     {
       "name": "Pulaagu TV",
@@ -1158,7 +1389,8 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": []
+      "sourceChecks": [],
+      "focusPriority": "standard"
     }
   ],
   "otherChannelHealth": {
@@ -1526,12 +1758,23 @@
     }
   },
   "summary": {
-    "priorityTotal": 25,
+    "priorityTotal": 26,
     "priorityIncluded": 1,
     "senegalIncluded": 10,
     "manifestCandidates": 19,
     "progressingManifests": 10
   },
-  "lastManualCheckAt": "2026-12-25T19:55:09.720138+00:00",
-  "lastAutomaticCheckAt": "2026-12-25T19:57:15.141Z"
+  "lastManualCheckAt": "2026-12-25T20:06:41.067Z",
+  "lastAutomaticCheckAt": "2026-12-25T19:57:15.141Z",
+  "priorityFocus": [
+    "RTS1.sn@SD",
+    "RTS2.sn@SD",
+    "RTS3.sn@SD",
+    "RTS4.sn@SD",
+    "RTS5.sn@SD",
+    "2STV.sn@SD",
+    "TFM.sn@SD",
+    "SenTV.sn@SD",
+    "WalfTV.sn@SD"
+  ]
 }

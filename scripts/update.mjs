@@ -278,7 +278,10 @@ async function main(){
   const metadata=[...parse(sources.doubo,"Doubo"),...parse(sources.adeel,"Adeel"),...parse(sources.nexonic,"Nexonic"),...parse(seed,"Sélection V1")];
   let old="";try{old=await readFile(resolve(ROOT,"SeptOpus_TV.m3u"),"utf8")}catch(e){if(e.code!=="ENOENT")throw e;}
   const tracker=JSON.parse(await readFile(resolve(ROOT,"senegal_channel_tracker.json"),"utf8"));
-  if(tracker.channels.length!==25)throw new Error("Inventaire SN prioritaire incomplet");
+  const mandatory=["rts1.sn","rts2.sn","rts3.sn","rts4.sn","rts5.sn","2stv.sn","tfm.sn","sentv.sn","walftv.sn"];
+  const trackedIds=new Set(tracker.channels.map(channelKey));
+  if(tracker.channels.length<26||trackedIds.size!==tracker.channels.length||mandatory.some(id=>!trackedIds.has(id)))
+    throw new Error("Inventaire SN prioritaire incomplet");
   const senegal=await verifiedSenegal(direct,sources.sn,metadata,tracker,old);
   const result=select({...sources,seed,senegal});
   const output=render(result);

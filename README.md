@@ -16,12 +16,18 @@ Le générateur Node.js utilise les listes publiques mises à jour en amont, san
 
 Le guide EPG provient de Doubo et ne couvre que les chaînes pour lesquelles un guide public est disponible. Le contrôle effectué par les sources amont n'est pas un test depuis le Sénégal, et la disponibilité de chaque flux peut changer. Les chaînes payantes Canal+ et beIN Sports classiques ne sont pas proposées.
 
-## Phase Sénégal — 25 chaînes prioritaires (25 décembre 2026)
+## Phase Sénégal — 26 chaînes prioritaires (25 décembre 2026)
 
-- [Registre de recherche détaillé](senegal_channel_tracker.json) : 25 cibles avec sources, restrictions, candidats admissibles, tests, statut et prochaine action. Les candidats non intégrés restent surveillés. Les ressources officielles examinées sont réinterrogées et les nouveaux liens non approuvés sont signalés pour examen, jamais intégrés automatiquement sans contrôle de leur origine.
-- 13 manifestes distincts contrôlés lors de cette phase : les 10 flux de la playlist précédente ont tous présenté une progression. 2STV et iTV ont retourné HTTP 404; Sunu Label TV HTTP 503. Africa 7 est la seule des 25 cibles déjà intégrée (4 %). Les RTS 1–5 et Sen TV délivrent des références temporaires; elles ne sont ni enregistrées ni contournées. Sunu Yeuf et Pulaagu sont notamment annoncées sur des bouquets officiels payants.
+- [Registre de recherche détaillé](senegal_channel_tracker.json) : 26 cibles (25 initiales + TFM) avec sources, restrictions, candidats admissibles, tests, statut et prochaine action. Les candidats non intégrés restent surveillés. Les ressources officielles examinées sont réinterrogées et les nouveaux liens non approuvés sont signalés pour examen, jamais intégrés automatiquement sans contrôle de leur origine.
+- 13 manifestes distincts contrôlés lors de cette phase : les 10 flux de la playlist précédente ont tous présenté une progression. 2STV et iTV ont retourné HTTP 404; Sunu Label TV HTTP 503. Africa 7 est la seule des 26 cibles déjà intégrée (environ 3,8 %). Les RTS 1–5 et Sen TV délivrent des références temporaires; elles ne sont ni enregistrées ni contournées. Sunu Yeuf et Pulaagu sont notamment annoncées sur des bouquets officiels payants.
 - 2 666 chaînes dans l'édition publiée, dont 10 sénégalaises, 132 sportives et 166 africaines. Aucun flux d'un autre pays modifié par cette phase. Les tests distants ne prouvent pas l'accessibilité au Sénégal, et ne garantissent pas la lecture ultérieure ou la disponibilité 24/7.
 - Le guide XMLTV demeure identique; son étendue dépend du fournisseur EPG. Aucun programme n'est téléchargé, enregistré, hébergé ou rediffusé.
+
+### Recherche renforcée : RTS, 2STV, TFM, Sen TV et Walf TV
+
+Les cinq grands réseaux sont suivis en priorité, en incluant les cinq antennes RTS. Le moniteur surveille les pages du diffuseur 2STV (plusieurs domaines), le lecteur public iGFM (requête de consultation déclarée), les métadonnées publiques des directs Dailymotion officiels, ainsi que les lecteurs aCAN des sites Walfadjri et ActuNet. Aucune URL signée n'est réutilisée. Au dernier contrôle du 25 décembre, 2STV renvoie HTTP 404; le lecteur Walf dépend d'une signature; le lecteur historique Sen TV d'ActuNet renvoie HTTP 404; les directs TFM et RTS 1 sur Dailymotion sont publiés mais hors antenne au moment du contrôle. Aucun nouveau flux permanent n'est donc présenté comme validé.
+
+[Accès officiels de secours et journal de recherche](sources/senegal-official-viewing.md). Ces liens web ne sont pas des entrées M3U.
 
 ## Sources et attribution
 

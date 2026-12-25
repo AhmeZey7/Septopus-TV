@@ -9,13 +9,20 @@ function safeURL(raw, hosts, allowQuery = false) {
     throw new Error('URL hors périmètre ou avec authentification');
   return u;
 }
-async function readText(raw, hosts, {max=262144, query=false, fetcher=fetch}={}) {
+async function readText(raw, hosts, {max=262144, query=false, fetcher=fetch, postChannel=null}={}) {
   let u=safeURL(raw,hosts,query);
+  // This exact endpoint is the public, read-only player request declared by iGFM's
+  // watch() JavaScript. Never accept arbitrary POST destinations, cookies or credentials.
+  if(postChannel!==null&&(u.href!=='https://www.igfm.sn/fetchers/fetch_live.php'||!['tfm','lobstv'].includes(postChannel)))
+    throw new Error('Requête lecteur hors périmètre');
+  const post=postChannel===null?{}:{method:'POST',body:new URLSearchParams({channel:postChannel}).toString()};
+  const extraHeaders=postChannel===null?{}:{'X-Requested-With':'XMLHttpRequest','Content-Type':'application/x-www-form-urlencoded','Referer':'https://www.igfm.sn/'+postChannel+'-live'};
   for(let redirects=0; redirects<4; redirects++){
-    const r=await fetcher(u.href,{redirect:'manual',signal:AbortSignal.timeout(15000),
-      headers:{'Accept':'*/*','User-Agent':'SeptOpusTV public metadata monitor','Cache-Control':'no-cache'}});
+    const r=await fetcher(u.href,{...post,redirect:'manual',signal:AbortSignal.timeout(15000),
+      headers:{'Accept':'*/*','User-Agent':'SeptOpusTV public metadata monitor','Cache-Control':'no-cache',...extraHeaders}});
     if([301,302,303,307,308].includes(r.status)){
       const next=r.headers.get('location');await r.body?.cancel().catch(()=>{});
+      if(postChannel!==null)throw new Error('Redirection du lecteur POST non suivie');
       if(!next)throw new Error('Redirection sans destination');
       u=safeURL(new URL(next,u).href,hosts,query);continue;
     }
@@ -89,10 +96,25 @@ export async function discover(row){
   for(const d of row.discovery||[]){
     try{
       // Only explicitly reviewed public pages/API resources; never extract or persist signed URLs.
-      const {body}=await readText(d.url,[new URL(d.url).hostname],{max:2000000});
+      if(d.kind==='dailymotion-metadata'){
+        // Official, documented public metadata fields; no player token, media or ingest request.
+        const u=new URL(d.url);
+        if(u.origin!=='https://api.dailymotion.com'||!/^\/video\/x[a-z0-9]+$/i.test(u.pathname)||u.search)
+          throw new Error('API vidéo hors périmètre');
+        u.searchParams.set('fields','id,title,mode,onair,status,published,live_airing_time');
+        const {body}=await readText(u.href,[u.hostname],{query:true,max:100000});
+        const j=JSON.parse(body);
+        findings.push({source:d.url,checkedAt:new Date().toISOString(),result:'HTTP 200',platform:'Dailymotion',mode:j.mode||null,onAir:j.onair===true,publication:j.status||null,temporaryReferences:0,unreviewedReferences:0,approvedCandidates:0});
+        continue;
+      }
+      const {body}=await readText(d.url,[new URL(d.url).hostname],{max:2000000,postChannel:d.kind==='igfm-player'?d.channel:null});
       const text=body.replace(/\\\//g,'/').replace(/&amp;/g,'&');
       const raw=[...new Set(text.match(/https:\/\/[^\s"'<>\\]+?\.m3u8(?:\?[^\s"'<>\\]*)?/gi)||[])];
-      let signed=0,review=0;
+      // Walf's official embedded player contains a character-array URL with a
+      // wmsAuthSign parameter. Count only its marker; do not decode or retain the URL.
+      const signedMarker=/"w"\s*,\s*"m"\s*,\s*"s"\s*,\s*"A"\s*,\s*"u"\s*,\s*"t"\s*,\s*"h"\s*,\s*"S"\s*,\s*"i"\s*,\s*"g"\s*,\s*"n"/i;
+      let signed=signedMarker.test(text)?1:0,review=0;
+      const platformReferences=[...new Set((text.match(/https:\/\/(?:geo\.dailymotion\.com|www\.youtube(?:-nocookie)?\.com)\/(?:embed|player)\/[^\s"'<>\\]+/gi)||[]).map(x=>x.split('?')[0]))].length;
       for(const v of raw){
         if(v.includes('?')){signed++;continue;}
         if(d.metadataOnly||!d.allowedHosts?.length){review++;continue;}
@@ -102,7 +124,7 @@ export async function discover(row){
           out.push({url:u.href,source:d.url});
         }catch{review++;}
       }
-      findings.push({source:d.url,checkedAt:new Date().toISOString(),result:'HTTP 200',temporaryReferences:signed,unreviewedReferences:review,approvedCandidates:out.filter(x=>x.source===d.url).length});
+      findings.push({source:d.url,checkedAt:new Date().toISOString(),result:'HTTP 200',temporaryReferences:signed,unreviewedReferences:review,platformReferences,approvedCandidates:out.filter(x=>x.source===d.url).length});
     }catch(e){findings.push({source:d.url,checkedAt:new Date().toISOString(),result:String(e.message).split('?')[0].slice(0,150)});}
   }
   return {candidates:out,findings};
