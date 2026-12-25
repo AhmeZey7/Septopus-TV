@@ -1,0 +1,15 @@
+{
+  "channels": 2662,
+  "sports": 132,
+  "africa": 162,
+  "africanCountries": 35,
+  "senegal": 6,
+  "groups": 165,
+  "sportGroups": 22,
+  "countries": 146,
+  "bySource": {
+    "Adeel": 342,
+    "Doubo": 2282,
+    "Nexonic": 38
+  }
+}
