@@ -11,7 +11,7 @@ const FREE_SPORTS = /^(?:Africa\s?24 Sport|AfroSport(?: Nigeria)?|CRTV Sports an
 const SPORT_DOMAINS = ["africa24.vedge.infomaniak.com","infomaniak.com","qna.org.qa","mgmlcdn.com","streamlock.net","akamaized.net","cloudfront.net","wurl.com","wurl.tv","amagi.tv","playouts.now.amagi.tv","frequency.stream","rmtv.akamaized.net","30a-tv.com","otteravision.com","multistream.it","rpn.bozztv.com","mnb.mn","r.eu.cdn-redge.media","nbcuni.com"];
 const PAID = /(?:canal\s*\+|canalplus|beIN\s*Sports(?!\s*XTRA(?:\s+en\s+Espa[nñ]ol)?(?:\s*(?:\(|$)))|eurosport|sky\s*(?:sports?|cinema|racing)|premier\s*sports|supersport|dstv|sportdigital|tnt sports|rmc sport(?!\s*news)|fox sports|ESPN(?!8)|NHL Network|NBA (?:TV|AntenaPlay)|NHL AntenaPlay|MUTV|Inter TV|DAZN|hard knocks|NFL Network|NFL RedZone|MLB Network|TUDN|StarPlus|WWE Network|Big Ten Network|SEC Network|ACC Network|GolfPass|TyC Sports)/i;
 const BROKEN_HOST = /(?:omxx\.net|iptv-24\.net|alwaysdata\.net|ranapkz|rezofoot|vavoo|smartplaytv\.in|tinyurl\.com|\/get\.php)/i;
-const AUTH_QUERY = /[?&](?:jwt|token|access_token|auth|authorization|sig|signature|expires|expiry|key|password|username|sessionid|session_id|policy|hdnea|hdnts|x-amz-signature|x-amz-credential)=/i;
+const AUTH_QUERY = /[?&](?:jwt|token|access_token|auth|authorization|sig|signature|expires|expiry|key|password|username|sessionid|session_id|wmsauthsign|policy|hdnea|hdnts|x-amz-signature|x-amz-credential)=/i;
 const BAD_CONTENT = /\b(?:adult|xxx|porn(?:o)?|18\+|nsfw)\b/i;
 const GAMBLING = /\b(?:poker|betting|DraftKings|SportsGrid|ATG Live|TJK TV|Sky Racing)\b/i;
 function attr(h,k){return h.match(new RegExp("\\b"+k+'="([^"]*)"',"i"))?.[1]||"";}
@@ -53,8 +53,32 @@ function sportGroup(x){
  [/^Rugby/i,"Rugby"],[/^(Cricket|Willow)/i,"Cricket"],[/^(CBS Sports Golazo|NBC Sports NOW|ESPN8|TSN The Ocho|ACC|Pac ?12)/i,"Réseaux américains"],
  [/^Fuel TV/i,"FUEL TV"],[/^FloHockey/i,"Hockey"],[/^Billiard/i,"Billard"]];return "SPORTS | "+(g.find(([r])=>r.test(s))?.[1]||"Autres chaînes");
 }
+const SN_GROUPS = [
+ ["Publiques et institutionnelles", /^(rts[12345]|chaineparlementaire|lcp)$/i],
+ ["Généralistes", /^(2stv|7tvsenegal|africa7|aadatv|cnmtv|dakartvinternational|dunyatv|gtv|itv|rdvtv|rewmitv|sentv|ssmtv|sunulabeltv|tfm|walftv)$/i],
+ ["Sports", /^(bantambatv|luttetv|dsports|totalmediasport)$/i],
+ ["Religieuses", /^(a2ireligion|ahloumouridetv|ahlousunnahtv|alfaydatv|alkhadimiyyahtv|almouridiyyahtv|assamadiyyatv|asfiyahitv|bichritv|chabibatv|imtv|istikhama(tv)?|lampfalltv|layenetv|malikiatv|medinabayetv|mourchidtv|mouridetv|tawhidtv|tfmreligions|tivaouanetv|toubabeleltv|toubamondebitv|toubatv)$/i],
+ ["Régionales et communautaires", /^(bambeytv|casamediatv|canalbanlieuetv|diamaguenetv|gmstv|grandyofftv|lougatv|mbourtv|ngorplustv|ouesttv|prestigethi(e|è)stv|saloumtv|sangalkamtv|tvssaloum|zigtv)$/i],
+ ["Diaspora et langues nationales", /^(a2itv|a2inaija|afrikapoulaartv|diaspora24|pulaagu|radiotelefulbe)$/i],
+ ["Éducation et jeunesse", /^(canaleducation|drtstv|senjeunestv|teleecole|teleucb)$/i],
+ ["Culture, musique et divertissement", /^(a2imusic|amanitv|2sracines|fashionafricatv|galsen24tv|gelongalchannel|keurndananetv|rtjtv|sunuyeuf|telemusiksenegal|tmtv|urbanafricatv|wassatv|yakaartv)$/i],
+ ["Web TV et information", /^(2atv|313digital|dakaractutv|ecomediatv|leraltv|lobstv|mediainfostv|onenationtv|publicsntv|rtmdtv|senewebtv|siweultv|sunugal24|telesenegaltv|terangasenegaltv|wanneltv|wf1tv|xalaattv)$/i],
+];
+function senegalGroup(x){
+ const id=(x.id.split(".")[0]||"").replace(/[^a-z0-9]/gi,"");
+ const category=SN_GROUPS.find(([,r])=>r.test(id))?.[0]||
+   (isSports(x)?"Sports":/religious|religion/i.test(x.category)?"Religieuses":/music|culture|entertainment/i.test(x.category)?"Culture, musique et divertissement":/education|kids/i.test(x.category)?"Éducation et jeunesse":/news|business/i.test(x.category)?"Web TV et information":"Autres chaînes");
+ return "Sénégal | "+category;
+}
+function groupRank(g){
+ if(g.startsWith("Sénégal | ")){
+   const category=g.split(" | ")[1]; const i=SN_GROUPS.findIndex(([n])=>n===category);
+   return "00"+String(i<0?99:i).padStart(2,"0")+g;
+ }
+ return g.startsWith("SPORTS")?"01"+g:g.startsWith("Afrique")?"02"+g:"03"+g;
+}
 function grouping(x){
- if(isSports(x))return sportGroup(x);if(x.code==="SN")return "Sénégal";if(PANA.test(x.name))return "Afrique | Panafricaines";
+ if(x.code==="SN")return senegalGroup(x);if(isSports(x))return sportGroup(x);if(PANA.test(x.name))return "Afrique | Panafricaines";
  const c=x.code==="ZZ"?"International":countryFormatter.of(x.code);
  return AFRICA.has(x.code)?"Afrique | "+c:c;
 }
@@ -107,16 +131,16 @@ const EXTRA_SPORT_HOSTS = [
 ];
 function matchedOrigin(x,pairs){return pairs.some(([r,domains])=>r.test(x.name)&&domainAllowed(x.url,domains));}
 
-function select({doubo,free,adeel,nexonic,seed}){
+function select({doubo,free,adeel,nexonic,seed,senegal=[]}){
  const d=parse(doubo,"Doubo"),a=parse(adeel,"Adeel"),n=parse(nexonic,"Nexonic"),f=parse(free,"Free-TV"),v=parse(seed,"Sélection V1");
  // Stop on upstream failure/truncation instead of replacing a healthy playlist.
  if(d.length<2500||a.length<5000||n.length<2000||f.length<1000)throw new Error("Incomplete upstream catalogue; existing playlist retained");
  const freetvURLs=new Set(f.filter(x=>!/\[(?:Geo-blocked|Offline)\]|Ⓖ/i.test(x.name)).map(x=>x.url));
  const reviewed=new Map(v.filter(admissible).map(x=>[x.url,x]));
- const candidates=[];
- for(const x of d)if(admissible(x))candidates.push(x);
+ const candidates=[...senegal];
+ for(const x of d)if(x.code!=="SN"&&admissible(x))candidates.push(x);
  for(const x0 of [...a,...n]){
-    const x={...x0};if(!admissible(x))continue;
+    const x={...x0};if(x.code==="SN"||!admissible(x))continue;
     const previous=reviewed.get(x.url);
     // Supplemental links: already reviewed V1, independently listed by Free-TV and currently validated,
     // or direct regional broadcasters / recognized free sports feeds on approved providers.
@@ -137,8 +161,7 @@ function select({doubo,free,adeel,nexonic,seed}){
    if(urls.has(x.url)||ids.has(id)||names.has(key))continue;
    urls.add(x.url);ids.add(id);names.add(key);result.push({...x,group});
  }
- const rank=g=>g==="Sénégal"?"00":g.startsWith("SPORTS")?"01"+g:g.startsWith("Afrique")?"02"+g:"03"+g;
- result.sort((a,b)=>rank(a.group).localeCompare(rank(b.group),"fr")||a.name.localeCompare(b.name,"fr")||a.id.localeCompare(b.id));
+ result.sort((a,b)=>groupRank(a.group).localeCompare(groupRank(b.group),"fr")||a.name.localeCompare(b.name,"fr")||a.id.localeCompare(b.id));
  if(result.length<1000)throw new Error("Unsafe result size; existing playlist retained");
  return result;
 }
@@ -147,13 +170,73 @@ function render(result){
   +'# SeptOpus TV V2 | Gratuit, sources publiques | EPG XMLTV Doubo\n'
   +'# Attribution: Doubo Public Channel Directory (CC BY 4.0) https://github.com/streamline-iptv/iptv-playlists\n'
   +'# Sources complémentaires: https://github.com/Free-TV/IPTV ; https://github.com/AdeelWajid/iptv_validated_list ; https://github.com/nexonic-technologies/nexonic-iptv\n'
+  +'# Sénégal : sources publiques IPTV-org et sources directes des diffuseurs (manifestes HLS contrôlés).\n'
   +'# Sélection et classement adaptés; les droits des programmes appartiennent aux diffuseurs.\n'
   +'# Disponibilité au Sénégal non testée localement; aucun contournement géographique.\n';
  return header+result.map(x=>'#EXTINF:-1 tvg-id="'+cleanText(x.id)+'" tvg-logo="'+cleanText(x.logo)+'" tvg-country="'+cleanText(x.code)+'" group-title="'+cleanText(x.group)+'",'+cleanText(x.name)+'\n'+x.url+'\n').join("");
 }
 function summarize(result){
  const bySource={},groups={};for(const x of result){bySource[x.source]=(bySource[x.source]||0)+1;groups[x.group]=(groups[x.group]||0)+1;}
- return {channels:result.length,sports:result.filter(x=>x.group.startsWith("SPORTS |")).length,africa:result.filter(x=>AFRICA.has(x.code)).length,africanCountries:new Set(result.filter(x=>AFRICA.has(x.code)).map(x=>x.code)).size,senegal:result.filter(x=>x.code==="SN").length,groups:Object.keys(groups).length,sportGroups:Object.keys(groups).filter(x=>x.startsWith("SPORTS |")).length,countries:new Set(result.map(x=>x.code)).size,bySource};
+ return {channels:result.length,sports:result.filter(x=>x.group.startsWith("SPORTS |")).length,africa:result.filter(x=>AFRICA.has(x.code)).length,africanCountries:new Set(result.filter(x=>AFRICA.has(x.code)).map(x=>x.code)).size,senegal:result.filter(x=>x.code==="SN").length,senegalGroups:Object.fromEntries(Object.entries(groups).filter(([key])=>key.startsWith("Sénégal | "))),groups:Object.keys(groups).length,sportGroups:Object.keys(groups).filter(x=>x.startsWith("SPORTS |")).length,countries:new Set(result.map(x=>x.code)).size,bySource};
+}
+
+
+// Dedicated Senegalese inventory. No segment or programme is fetched; only HLS
+// manifests on the public broadcaster/CDN sources are checked. Unlisted providers
+// require review before they can be used by the automatic refresh.
+const SN_ORIGINS=["sen-gt.com","acangroup.org","sunnahmediagroupe.com","imediasn.com","endour.net","goccn.cloud","streamlock.net","streamakaci.tv","d24tv.com","play.video.primcast.com","rezopro.playerlive.nl"];
+function snCandidate(x){
+ return x.code==="SN"&&admissible(x)&&!x.url.includes("?")&&domainAllowed(x.url,SN_ORIGINS);
+}
+async function readManifest(url){
+ const res=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{"User-Agent":"SeptOpusTV playlist check (HLS metadata only)","Accept":"application/vnd.apple.mpegurl, application/x-mpegURL, */*"}});
+ if(!res.ok)throw new Error("HTTP "+res.status);
+ if(!res.url.startsWith("https://"))throw new Error("insecure redirect");
+ const length=Number(res.headers.get("content-length")||0);
+ if(length>262144)throw new Error("manifest too large");
+ const reader=res.body.getReader(), decoder=new TextDecoder();
+ let bytes=0,body="";
+ try{while(true){const {value,done}=await reader.read();if(done)break;bytes+=value.length;if(bytes>262144)throw new Error("manifest too large");body+=decoder.decode(value,{stream:true});}body+=decoder.decode();}
+ finally{await reader.cancel().catch(()=>{});}
+ if(!body.trimStart().startsWith("#EXTM3U"))throw new Error("not HLS");
+ return {body,url:res.url};
+}
+function isLiveManifest(body){
+ return /#EXT-X-TARGETDURATION:/.test(body)&&/#EXTINF:/.test(body)&&!/#EXT-X-ENDLIST/.test(body)&&!/#EXT-X-KEY:.*METHOD=(?!NONE(?:,|$))/m.test(body);
+}
+async function testSenegal(x){
+ for(let pass=0;pass<2;pass++)try{
+   let {body,url}=await readManifest(x.url);
+   for(let attempt=0;attempt<2&&body.includes("#EXT-X-STREAM-INF");attempt++){
+     const variant=body.match(/#EXT-X-STREAM-INF[^\r\n]*\r?\n([^#\s][^\r\n]*)/);
+     if(!variant)throw new Error("no HLS variant");
+     const next=new URL(variant[1].trim(),url);
+     if(next.protocol!=="https:")throw new Error("insecure variant");
+     ({body,url}=await readManifest(next.href));
+   }
+   return isLiveManifest(body);
+ }catch(e){if(pass===1||/HTTP (401|403|451)/.test(e.message)){console.log("SN non confirmé: "+x.name+" ("+e.message+")");return false;}}
+ return false;
+}
+async function verifiedSenegal(direct,upstream,metadata){
+ const known=parse(direct,"Diffuseurs SN"),listed=parse(upstream,"IPTV-org SN");
+ const logos=new Map(metadata.filter(x=>x.logo).map(x=>[x.id.split("@")[0].toLowerCase(),x.logo]));
+ const seen=new Set(),candidates=[];
+ for(const x of [...known,...listed]){
+   if(!snCandidate(x)||seen.has(x.url))continue;
+   seen.add(x.url);
+   if(!x.logo)x.logo=logos.get(x.id.split("@")[0].toLowerCase())||"";
+   candidates.push(x);
+ }
+ const checks=await Promise.all(candidates.map(async x=>[x,await testSenegal(x)]));
+ const valid=[],ids=new Set();
+ for(const [x,ok] of checks){
+   const key=x.id.split("@")[0].toLowerCase();
+   if(ok&&!ids.has(key)){ids.add(key);valid.push(x);}
+ }
+ if(!valid.length)throw new Error("No Senegalese public HLS manifest verified; previous edition retained");
+ console.log("SN: "+valid.length+" verified manifests / "+candidates.length+" candidates");
+ return valid;
 }
 
 import {readFile,writeFile,rename} from "node:fs/promises";
@@ -164,7 +247,8 @@ const SOURCE_URLS={
   doubo:"https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u",
   free:"https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
   adeel:"https://raw.githubusercontent.com/AdeelWajid/iptv_validated_list/main/playlist.m3u",
-  nexonic:"https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/verified.m3u"
+  nexonic:"https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/verified.m3u",
+  sn:"https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sn.m3u"
 };
 async function download(url){
   const res=await fetch(url,{signal:AbortSignal.timeout(60000),headers:{"User-Agent":"SeptOpusTV public playlist builder"}});
@@ -179,11 +263,17 @@ async function atomicWrite(path,contents){const temp=path+".tmp";await writeFile
 async function main(){
   const sourcePairs=await Promise.all(Object.entries(SOURCE_URLS).map(async ([name,url])=>[name,await download(url)]));
   const seed=await readFile(resolve(ROOT,"sources/selection-v1.m3u"),"utf8");
-  const result=select({...Object.fromEntries(sourcePairs),seed});
+  const sources=Object.fromEntries(sourcePairs);
+  const direct=await readFile(resolve(ROOT,"sources/senegal-public.m3u"),"utf8");
+  const metadata=[...parse(sources.doubo,"Doubo"),...parse(sources.adeel,"Adeel"),...parse(sources.nexonic,"Nexonic"),...parse(seed,"Sélection V1")];
+  const senegal=await verifiedSenegal(direct,sources.sn,metadata);
+  const result=select({...sources,seed,senegal});
   const output=render(result);
   // Prevent large catalogue drops; retain the last successful edition when a provider is unstable.
   let old="";try{old=await readFile(resolve(ROOT,"SeptOpus_TV.m3u"),"utf8")}catch(e){if(e.code!=="ENOENT")throw e;}
   const oldCount=(old.match(/^#EXTINF:/gm)||[]).length;
+  const oldSN=old?(old.match(/^#EXTINF:.*tvg-country="SN"/gm)||[]).length:0;
+  if(oldSN&&senegal.length<Math.ceil(oldSN/2))throw new Error("Senegal catalogue dropped by more than half; prior edition retained");
   if(oldCount&&result.length<oldCount*0.75)throw new Error("Catalogue dropped by more than 25%; existing edition retained");
   if((output.match(/^#EXTINF:/gm)||[]).length!==result.length||new Set(result.map(x=>x.url)).size!==result.length)throw new Error("Output validation failed");
   const stats=summarize(result);
@@ -194,8 +284,12 @@ async function main(){
 if(process.argv.includes("--self-test")){
   const sample='#EXTM3U\n#EXTINF:-1 tvg-id="Demo.sn@SD" group-title="General",Demo, Télé\nhttps://example.org/demo.m3u8\n';
   const [x]=parse(sample,"test");
-  if(x.name!=="Demo, Télé"||x.code!=="SN"||!admissible(x)||grouping(x)!=="Sénégal")throw new Error("Parser test failed");
+  if(x.name!=="Demo, Télé"||x.code!=="SN"||!admissible(x)||grouping(x)!=="Sénégal | Autres chaînes")throw new Error("Parser test failed");
   if(admissible({...x,url:"https://example.org/demo.m3u8?jwt=secret"})||admissible({...x,name:"beIN Sports 1"})||admissible({...x,name:"Demo [Geo-blocked]"}))throw new Error("Safety filter test failed");
-  if(grouping({...x,name:"FIFA+ French",category:"Sports"})!=="SPORTS | FIFA+")throw new Error("Sports grouping test failed");
+  if(grouping({...x,code:"FR",name:"FIFA+ French",category:"Sports"})!=="SPORTS | FIFA+")throw new Error("Sports grouping test failed");
+  if(grouping({...x,id:"BantambaTV.sn@SD",code:"SN",category:"Sports"})!=="Sénégal | Sports"||grouping({...x,id:"AhlouSunnahTV.sn@SD"})!=="Sénégal | Religieuses"||grouping({...x,id:"LougaTV.sn@SD"})!=="Sénégal | Régionales et communautaires")throw new Error("Senegal grouping failed");
+  if(!snCandidate({...x,url:"https://stream.sen-gt.com/test.m3u8"})||snCandidate({...x,url:"https://stream.sen-gt.com/test.m3u8?wmsAuthSign=xyz"}))throw new Error("Senegal domain filter failed");
+  if(!isLiveManifest("#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\na.ts\n")||isLiveManifest("#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\na.ts\n#EXT-X-ENDLIST"))throw new Error("HLS check failed");
   console.log("Self-tests passed");
 }else await main();
+

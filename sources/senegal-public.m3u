@@ -1,0 +1,18 @@
+#EXTM3U
+# Sources publiques publiées dans les pages de direct des diffuseurs ; chaque manifeste est vérifié avant inclusion.
+# Source : https://www.a2itv.com/
+#EXTINF:-1 tvg-id="A2iTV.sn@SD" tvg-country="SN" tvg-logo="https://www.a2itv.com/wp-content/uploads/2026/11/a2itv-partage-1200x630-1.jpg",A2i TV
+https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
+# Source : https://imediasn.com/
+#EXTINF:-1 tvg-id="IMTV.sn@SD" tvg-country="SN" tvg-logo="https://imediasn.com/wp-content/uploads/2019/11/cropped-LOgo-IM-TV-1-1-1.jpg",Islam Media TV
+https://tv.imediasn.com/hls/live/index.m3u8
+# Source : https://www.africa7radiotv.com/
+#EXTINF:-1 tvg-id="Africa7.sn@SD" tvg-country="SN" tvg-logo="https://africa7media.com/wp-content/uploads/2024/12/Africa7-logo-BLANC-scaled-1.png",Africa 7
+https://stream.d24tv.com/hls/stream1/stream.m3u8
+# Source : https://amanitv.media/
+#EXTINF:-1 tvg-id="AmaniTV.sn@SD" tvg-country="SN" tvg-logo="https://amanitv.media/wp-content/uploads/2021/07/ama-tv-logo.png",Amani TV
+https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8
+# Source : https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/
+#EXTINF:-1 tvg-id="ITV.sn@SD" tvg-country="SN",iTV
+https://rezopro.playerlive.nl/itv_senegal/itv_senegal/playlist.m3u8
+

@@ -1,14 +1,24 @@
 {
-  "channels": 2662,
+  "channels": 2666,
   "sports": 132,
-  "africa": 162,
+  "africa": 166,
   "africanCountries": 35,
-  "senegal": 6,
-  "groups": 165,
+  "senegal": 10,
+  "senegalGroups": {
+    "Sénégal | Généralistes": 1,
+    "Sénégal | Religieuses": 3,
+    "Sénégal | Régionales et communautaires": 2,
+    "Sénégal | Diaspora et langues nationales": 1,
+    "Sénégal | Éducation et jeunesse": 1,
+    "Sénégal | Culture, musique et divertissement": 2
+  },
+  "groups": 170,
   "sportGroups": 22,
   "countries": 146,
   "bySource": {
-    "Adeel": 342,
+    "Diffuseurs SN": 4,
+    "IPTV-org SN": 6,
+    "Adeel": 336,
     "Doubo": 2282,
     "Nexonic": 38
   }
