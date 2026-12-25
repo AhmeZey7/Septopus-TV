@@ -1,0 +1,41 @@
+name: Actualiser SeptOpus TV
+
+on:
+  schedule:
+    - cron: '27 6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/update.mjs'
+      - 'sources/selection-v1.m3u'
+      - '.github/workflows/refresh.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: septopus-tv-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier le générateur
+        run: node scripts/update.mjs --self-test
+      - name: Recréer la playlist
+        run: node scripts/update.mjs
+      - name: Publier uniquement les changements
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add SeptOpus_TV.m3u stats.json
+          if git diff --cached --quiet; then
+            echo 'Aucun changement.'
+          else
+            git commit -m 'Actualisation automatique SeptOpus TV'
+            git push
+          fi
