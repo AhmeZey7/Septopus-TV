@@ -16,8 +16,9 @@
   "sportGroups": 22,
   "countries": 146,
   "bySource": {
-    "Diffuseurs SN": 4,
+    "SN intermittent": 1,
     "IPTV-org SN": 6,
+    "Diffuseurs SN": 3,
     "Adeel": 336,
     "Doubo": 2282,
     "Nexonic": 38
@@ -27,6 +28,6 @@
     "priorityIncluded": 1,
     "senegalIncluded": 10,
     "manifestCandidates": 19,
-    "progressingManifests": 10
+    "progressingManifests": 9
   }
 }

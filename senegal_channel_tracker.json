@@ -29,7 +29,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
       "status": "Flux temporaire",
@@ -56,17 +56,31 @@
       "sourceChecks": [
         {
           "source": "https://www.rts.sn/tv/rts-1",
-          "checkedAt": "2026-12-25T19:56:40.524Z",
+          "checkedAt": "2026-12-25T20:07:27.946Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/26/json",
-          "checkedAt": "2026-12-25T19:56:41.042Z",
+          "checkedAt": "2026-12-25T20:07:28.415Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
+          "unreviewedReferences": 0,
+          "platformReferences": 0,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://api.dailymotion.com/video/x7otvfl",
+          "checkedAt": "2026-12-25T20:07:28.893Z",
+          "result": "HTTP 200",
+          "platform": "Dailymotion",
+          "mode": "live",
+          "onAir": false,
+          "publication": "published",
+          "temporaryReferences": 0,
           "unreviewedReferences": 0,
           "approvedCandidates": 0
         }
@@ -104,7 +118,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
       "status": "Flux temporaire",
@@ -126,18 +140,20 @@
       "sourceChecks": [
         {
           "source": "https://www.rts.sn/tv/rts-2",
-          "checkedAt": "2026-12-25T19:56:40.339Z",
+          "checkedAt": "2026-12-25T20:07:27.851Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 2,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/32/json",
-          "checkedAt": "2026-12-25T19:56:41.018Z",
+          "checkedAt": "2026-12-25T20:07:28.406Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -164,7 +180,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
       "status": "Flux temporaire",
@@ -186,18 +202,20 @@
       "sourceChecks": [
         {
           "source": "https://www.rts.sn/tv/rts-3",
-          "checkedAt": "2026-12-25T19:56:40.353Z",
+          "checkedAt": "2026-12-25T20:07:27.874Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 1,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/42/json",
-          "checkedAt": "2026-12-25T19:56:41.017Z",
+          "checkedAt": "2026-12-25T20:07:28.403Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -224,7 +242,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
       "status": "Flux temporaire",
@@ -246,18 +264,20 @@
       "sourceChecks": [
         {
           "source": "https://www.rts.sn/tv/rts-4",
-          "checkedAt": "2026-12-25T19:56:40.356Z",
+          "checkedAt": "2026-12-25T20:07:27.857Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 2,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/51/json",
-          "checkedAt": "2026-12-25T19:56:41.021Z",
+          "checkedAt": "2026-12-25T20:07:28.410Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -284,7 +304,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; le lecteur public fournit des URL de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Paramètres temporaires; aucun lien signé conservé ou réutilisé.",
       "status": "Flux temporaire",
@@ -306,18 +326,20 @@
       "sourceChecks": [
         {
           "source": "https://www.rts.sn/tv/rts-5",
-          "checkedAt": "2026-12-25T19:56:40.343Z",
+          "checkedAt": "2026-12-25T20:07:27.856Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 2,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/52/json",
-          "checkedAt": "2026-12-25T19:56:41.020Z",
+          "checkedAt": "2026-12-25T20:07:28.403Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -355,19 +377,19 @@
       "resolution": null,
       "availability": "Échec ou restriction du manifeste",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://live.babslab.tech/memfs/ee8300af-18c5-4b02-bea5-3c85b09d8476.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.198Z",
+          "checkedAt": "2026-12-25T20:07:37.115Z",
           "attempts": [
             {
-              "result": "HTTP 404"
+              "result": "fetch failed"
             },
             {
-              "result": "HTTP 404"
+              "result": "fetch failed"
             }
           ]
         }
@@ -409,17 +431,29 @@
           "pathPattern": "^/memfs/[a-f0-9-]+\\.m3u8$"
         }
       ],
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "included": false,
       "selectedURL": null,
       "sourceChecks": [
         {
           "source": "https://2stv.net/live",
-          "checkedAt": "2026-12-25T19:56:40.452Z",
-          "result": "HTTP 200",
-          "temporaryReferences": 0,
-          "unreviewedReferences": 0,
-          "approvedCandidates": 1
+          "checkedAt": "2026-12-25T20:07:27.727Z",
+          "result": "fetch failed"
+        },
+        {
+          "source": "https://www.2stv.net/live",
+          "checkedAt": "2026-12-25T20:07:28.331Z",
+          "result": "fetch failed"
+        },
+        {
+          "source": "https://www.bantambatv.net/live",
+          "checkedAt": "2026-12-25T20:07:28.766Z",
+          "result": "fetch failed"
+        },
+        {
+          "source": "https://www.senegambiantv.net/live",
+          "checkedAt": "2026-12-25T20:07:29.167Z",
+          "result": "fetch failed"
         }
       ],
       "researchHistory": [
@@ -460,7 +494,7 @@
       "resolution": null,
       "availability": "Le lecteur iGFM intègre TFM LIVE sur Dailymotion. Les deux directs officiels sont publiés mais signalés hors antenne par leur métadonnée onair=false lors du contrôle.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T20:06:41.067Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Lecture via plateforme officielle uniquement; aucun HLS permanent autonome validé. Ne pas extraire les URL de session ni les flux d'abonnement.",
       "status": "Disponible uniquement sur une plateforme officielle",
@@ -501,7 +535,47 @@
           ]
         }
       ],
-      "focusPriority": "haute"
+      "focusPriority": "haute",
+      "sourceChecks": [
+        {
+          "source": "https://www.igfm.sn/tfm-live",
+          "checkedAt": "2026-12-25T20:07:27.589Z",
+          "result": "HTTP 403"
+        },
+        {
+          "source": "https://www.igfm.sn/fetchers/fetch_live.php",
+          "checkedAt": "2026-12-25T20:07:28.189Z",
+          "result": "HTTP 200",
+          "temporaryReferences": 0,
+          "unreviewedReferences": 0,
+          "platformReferences": 1,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://api.dailymotion.com/video/x7wcr45",
+          "checkedAt": "2026-12-25T20:07:28.655Z",
+          "result": "HTTP 200",
+          "platform": "Dailymotion",
+          "mode": "live",
+          "onAir": false,
+          "publication": "published",
+          "temporaryReferences": 0,
+          "unreviewedReferences": 0,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://api.dailymotion.com/video/x7uapkn",
+          "checkedAt": "2026-12-25T20:07:28.770Z",
+          "result": "HTTP 200",
+          "platform": "Dailymotion",
+          "mode": "live",
+          "onAir": false,
+          "publication": "published",
+          "temporaryReferences": 0,
+          "unreviewedReferences": 0,
+          "approvedCandidates": 0
+        }
+      ]
     },
     {
       "name": "Sen TV",
@@ -530,7 +604,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200 et API publique du lecteur; adresse de session.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "URL avec paramètres de session; pas de contournement.",
       "status": "Flux temporaire",
@@ -565,19 +639,35 @@
       "sourceChecks": [
         {
           "source": "https://sentv.sn/tv",
-          "checkedAt": "2026-12-25T19:56:40.676Z",
+          "checkedAt": "2026-12-25T20:07:28.148Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         },
         {
           "source": "https://tveapi.acan.group/myapiv2/directplayback/2/json",
-          "checkedAt": "2026-12-25T19:56:41.192Z",
+          "checkedAt": "2026-12-25T20:07:28.461Z",
           "result": "HTTP 200",
           "temporaryReferences": 1,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
+        },
+        {
+          "source": "https://actunet.net/regardez-sen-tv-direct-actunet-net/",
+          "checkedAt": "2026-12-25T20:07:29.043Z",
+          "result": "HTTP 200",
+          "temporaryReferences": 0,
+          "unreviewedReferences": 0,
+          "platformReferences": 0,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://acangroup.org/aar/sentv.php",
+          "checkedAt": "2026-12-25T20:07:30.136Z",
+          "result": "HTTP 404"
         }
       ],
       "researchHistory": [
@@ -617,7 +707,7 @@
       "resolution": null,
       "availability": "Le lecteur officiel aCAN est accessible, mais l'adresse HLS dépend d'une signature.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "Ne conserver ni réutiliser de signature; aucun contournement.",
       "status": "Flux temporaire",
@@ -647,10 +737,29 @@
       "sourceChecks": [
         {
           "source": "https://walf-groupe.com",
-          "checkedAt": "2026-12-25T19:56:39.705Z",
+          "checkedAt": "2026-12-25T20:07:27.613Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://walf-groupe.com/walf-tv/",
+          "checkedAt": "2026-12-25T20:07:28.641Z",
+          "result": "HTTP 200",
+          "temporaryReferences": 0,
+          "unreviewedReferences": 0,
+          "platformReferences": 0,
+          "approvedCandidates": 0
+        },
+        {
+          "source": "https://acangroup.org/aar/walftv_iframe.php",
+          "checkedAt": "2026-12-25T20:07:29.040Z",
+          "result": "HTTP 200",
+          "temporaryReferences": 1,
+          "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -725,13 +834,13 @@
       "resolution": null,
       "availability": "Échec ou restriction du manifeste",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://rezopro.playerlive.nl/itv_senegal/itv_senegal/playlist.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.198Z",
+          "checkedAt": "2026-12-25T20:07:37.115Z",
           "attempts": [
             {
               "result": "HTTP 404"
@@ -755,16 +864,17 @@
           "pathPattern": "^/itv_senegal/"
         }
       ],
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "included": false,
       "selectedURL": null,
       "sourceChecks": [
         {
           "source": "https://emedia.sn/regardez-itv-en-direct-partout-et-a-tout-moment/",
-          "checkedAt": "2026-12-25T19:56:41.484Z",
+          "checkedAt": "2026-12-25T20:07:28.895Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 1
         }
       ],
@@ -825,26 +935,27 @@
         }
       ],
       "resolution": null,
-      "availability": "Manifeste live, progression vérifiée à distance",
+      "availability": "Ancien flux conservé provisoirement; échec du test",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
-          "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.197Z",
-          "resolution": null,
+          "ok": false,
+          "restricted": false,
+          "checkedAt": "2026-12-25T20:07:37.114Z",
           "attempts": [
             {
-              "result": "progression",
-              "sequenceBefore": 717509,
-              "sequenceAfter": 717513
+              "result": "fetch failed"
+            },
+            {
+              "result": "fetch failed"
             }
           ]
         }
       ],
       "restrictions": "",
-      "status": "Validée et intégrée",
+      "status": "Disponible de manière intermittente",
       "nextAction": "Recontrôler au prochain passage; rechercher un secours public autorisé.",
       "discovery": [
         {
@@ -856,13 +967,13 @@
           "pathPattern": "^/hls/stream1/"
         }
       ],
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "included": true,
       "selectedURL": "https://stream.d24tv.com/hls/stream1/stream.m3u8",
       "sourceChecks": [
         {
           "source": "https://www.africa7radiotv.com/",
-          "checkedAt": "2026-12-25T19:56:40.647Z",
+          "checkedAt": "2026-12-25T20:07:28.230Z",
           "result": "URL hors périmètre ou avec authentification"
         }
       ],
@@ -888,7 +999,7 @@
       "resolution": null,
       "availability": "Page officielle HTTP 200; lecteur YouTube intégré.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "",
       "status": "Disponible uniquement sur une plateforme officielle",
@@ -905,10 +1016,11 @@
       "sourceChecks": [
         {
           "source": "https://www.leral.net/Leral-TV-en-direct-la-chaine-partout-dans-le-monde_a270638.html",
-          "checkedAt": "2026-12-25T19:56:41.138Z",
+          "checkedAt": "2026-12-25T20:07:28.358Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 1,
           "approvedCandidates": 0
         }
       ],
@@ -935,7 +1047,7 @@
       "resolution": null,
       "availability": "Site institutionnel et directs YouTube officiels; aucun HLS permanent.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "",
       "status": "Disponible uniquement sur une plateforme officielle",
@@ -952,11 +1064,8 @@
       "sourceChecks": [
         {
           "source": "https://www.rewmi.com",
-          "checkedAt": "2026-12-25T19:56:43.194Z",
-          "result": "HTTP 200",
-          "temporaryReferences": 0,
-          "unreviewedReferences": 0,
-          "approvedCandidates": 0
+          "checkedAt": "2026-12-25T20:07:37.111Z",
+          "result": "fetch failed"
         }
       ],
       "focusPriority": "standard"
@@ -982,7 +1091,7 @@
       "resolution": null,
       "availability": "Le CNRA référence dtv.sn (HTTP 503 au test); application GTV Sénégal identifiée.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "",
       "status": "Disponible uniquement sur une plateforme officielle",
@@ -999,7 +1108,7 @@
       "sourceChecks": [
         {
           "source": "https://dtv.sn",
-          "checkedAt": "2026-12-25T19:56:40.373Z",
+          "checkedAt": "2026-12-25T20:07:27.993Z",
           "result": "fetch failed"
         }
       ],
@@ -1031,13 +1140,13 @@
       "resolution": null,
       "availability": "Échec ou restriction du manifeste",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.199Z",
+          "checkedAt": "2026-12-25T20:07:37.115Z",
           "attempts": [
             {
               "result": "fetch failed"
@@ -1061,13 +1170,13 @@
           "pathPattern": "^/publiclive/sunulabel/"
         }
       ],
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "included": false,
       "selectedURL": null,
       "sourceChecks": [
         {
           "source": "https://www.labeltelevision.com/direct-sunulabel-tv",
-          "checkedAt": "2026-12-25T19:56:41.099Z",
+          "checkedAt": "2026-12-25T20:07:28.367Z",
           "result": "URL hors périmètre ou avec authentification"
         }
       ],
@@ -1095,7 +1204,7 @@
       "resolution": null,
       "availability": "Page iGFM retrouvée, mais réponse du lecteur incohérente (RFM). Identité du flux non confirmée.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": null,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "",
       "status": "Aucun flux public admissible trouvé",
@@ -1116,7 +1225,18 @@
       "consecutiveFailures": 0,
       "included": false,
       "selectedURL": null,
-      "sourceChecks": [],
+      "sourceChecks": [
+        {
+          "source": "https://www.igfm.sn/lobstv-live",
+          "checkedAt": "2026-12-25T20:07:28.018Z",
+          "result": "HTTP 403"
+        },
+        {
+          "source": "https://www.igfm.sn/fetchers/fetch_live.php",
+          "checkedAt": "2026-12-25T20:07:28.117Z",
+          "result": "HTTP 403"
+        }
+      ],
       "researchHistory": [
         {
           "date": "2026-12-25",
@@ -1334,7 +1454,7 @@
       "resolution": null,
       "availability": "Site et chaîne officielle de directs/replays; aucun manifeste HLS dans le HTML.",
       "lastResearchDate": "2026-12-25",
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [],
       "restrictions": "",
       "status": "Disponible uniquement sur une plateforme officielle",
@@ -1351,10 +1471,11 @@
       "sourceChecks": [
         {
           "source": "https://fulbetv.com/",
-          "checkedAt": "2026-12-25T19:56:40.588Z",
+          "checkedAt": "2026-12-25T20:07:28.334Z",
           "result": "HTTP 200",
           "temporaryReferences": 0,
           "unreviewedReferences": 0,
+          "platformReferences": 0,
           "approvedCandidates": 0
         }
       ],
@@ -1417,18 +1538,18 @@
     },
     "a2ireligion.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.200Z",
+          "checkedAt": "2026-12-25T20:07:37.117Z",
           "resolution": "1920x1080",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 17787,
-              "sequenceAfter": 17789
+              "sequenceBefore": 17852,
+              "sequenceAfter": 17854
             }
           ]
         }
@@ -1440,18 +1561,18 @@
     },
     "ahlousunnahtv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.200Z",
+          "checkedAt": "2026-12-25T20:07:37.117Z",
           "resolution": null,
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 12659,
-              "sequenceAfter": 12661
+              "sequenceBefore": 12822,
+              "sequenceAfter": 12824
             }
           ]
         }
@@ -1463,18 +1584,18 @@
     },
     "imtv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://tv.imediasn.com/hls/live/index.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.196Z",
+          "checkedAt": "2026-12-25T20:07:37.113Z",
           "resolution": null,
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 1473,
-              "sequenceAfter": 1474
+              "sequenceBefore": 1551,
+              "sequenceAfter": 1553
             }
           ]
         }
@@ -1486,18 +1607,18 @@
     },
     "gmstv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.201Z",
+          "checkedAt": "2026-12-25T20:07:37.119Z",
           "resolution": "1920x1080",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 103612,
-              "sequenceAfter": 103615
+              "sequenceBefore": 103678,
+              "sequenceAfter": 103681
             }
           ]
         }
@@ -1509,18 +1630,18 @@
     },
     "lougatv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.201Z",
+          "checkedAt": "2026-12-25T20:07:37.119Z",
           "resolution": "854x480",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 324,
-              "sequenceAfter": 326
+              "sequenceBefore": 389,
+              "sequenceAfter": 391
             }
           ]
         }
@@ -1532,18 +1653,18 @@
     },
     "a2itv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.868Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.196Z",
+          "checkedAt": "2026-12-25T20:07:37.112Z",
           "resolution": "1920x1080",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 17786,
-              "sequenceAfter": 17787
+              "sequenceBefore": 17851,
+              "sequenceAfter": 17853
             }
           ]
         }
@@ -1555,18 +1676,18 @@
     },
     "senjeunestv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.202Z",
+          "checkedAt": "2026-12-25T20:07:37.120Z",
           "resolution": "854x480",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 981,
-              "sequenceAfter": 983
+              "sequenceBefore": 1047,
+              "sequenceAfter": 1048
             }
           ]
         }
@@ -1578,18 +1699,18 @@
     },
     "a2imusic.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.199Z",
+          "checkedAt": "2026-12-25T20:07:37.116Z",
           "resolution": "1280x720",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 232925,
-              "sequenceAfter": 232927
+              "sequenceBefore": 232991,
+              "sequenceAfter": 232992
             }
           ]
         }
@@ -1601,18 +1722,18 @@
     },
     "amanitv.sn": {
       "consecutiveFailures": 0,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8",
           "ok": true,
-          "checkedAt": "2026-12-25T19:56:43.197Z",
+          "checkedAt": "2026-12-25T20:07:37.114Z",
           "resolution": "1280x720",
           "attempts": [
             {
               "result": "progression",
-              "sequenceBefore": 13924,
-              "sequenceAfter": 13927
+              "sequenceBefore": 14082,
+              "sequenceAfter": 14084
             }
           ]
         },
@@ -1620,7 +1741,7 @@
           "url": "https://goccn.cloud/hls/amanitv/index.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.200Z",
+          "checkedAt": "2026-12-25T20:07:37.118Z",
           "attempts": [
             {
               "result": "Réponse non HLS"
@@ -1637,14 +1758,14 @@
       "selectedURL": "https://play.video.primcast.com/aoblive/amanitv/playlist.m3u8"
     },
     "a2inaija.sn": {
-      "consecutiveFailures": 1,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "consecutiveFailures": 2,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.199Z",
+          "checkedAt": "2026-12-25T20:07:37.116Z",
           "attempts": [
             {
               "result": "HTTP 404"
@@ -1661,14 +1782,14 @@
       "selectedURL": null
     },
     "chabibatv.sn": {
-      "consecutiveFailures": 1,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "consecutiveFailures": 2,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.201Z",
+          "checkedAt": "2026-12-25T20:07:37.118Z",
           "attempts": [
             {
               "result": "HTTP 404"
@@ -1685,14 +1806,14 @@
       "selectedURL": null
     },
     "cnmtv.sn": {
-      "consecutiveFailures": 1,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "consecutiveFailures": 2,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.201Z",
+          "checkedAt": "2026-12-25T20:07:37.119Z",
           "attempts": [
             {
               "result": "HTTP 404"
@@ -1709,14 +1830,14 @@
       "selectedURL": null
     },
     "onenationtv.sn": {
-      "consecutiveFailures": 1,
-      "lastCheckAt": "2026-12-25T19:57:15.140Z",
+      "consecutiveFailures": 2,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://endour.net/hls/One_nationtv/index.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.202Z",
+          "checkedAt": "2026-12-25T20:07:37.120Z",
           "attempts": [
             {
               "result": "HTTP 404"
@@ -1733,14 +1854,14 @@
       "selectedURL": null
     },
     "telemusiksenegal.sn": {
-      "consecutiveFailures": 1,
-      "lastCheckAt": "2026-12-25T19:57:15.141Z",
+      "consecutiveFailures": 2,
+      "lastCheckAt": "2026-12-25T20:08:07.869Z",
       "tests": [
         {
           "url": "https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8",
           "ok": false,
           "restricted": false,
-          "checkedAt": "2026-12-25T19:56:43.202Z",
+          "checkedAt": "2026-12-25T20:07:37.120Z",
           "attempts": [
             {
               "result": "fetch failed"
@@ -1762,10 +1883,10 @@
     "priorityIncluded": 1,
     "senegalIncluded": 10,
     "manifestCandidates": 19,
-    "progressingManifests": 10
+    "progressingManifests": 9
   },
   "lastManualCheckAt": "2026-12-25T20:06:41.067Z",
-  "lastAutomaticCheckAt": "2026-12-25T19:57:15.141Z",
+  "lastAutomaticCheckAt": "2026-12-25T20:08:07.869Z",
   "priorityFocus": [
     "RTS1.sn@SD",
     "RTS2.sn@SD",
